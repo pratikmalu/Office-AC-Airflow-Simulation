@@ -1,13 +1,13 @@
 # Office AC Airflow Simulation
 
-Numerical investigation into optimal air-conditioner placement in an office room, validated against ASHRAE comfort standards. Published in Springer (2024).
+CFD-based investigation into occupant thermal comfort in office spaces, comparing three different air-conditioning layout configurations. Published in Springer (2024).
 
 ## Overview
-This project modeled three different office layout configurations and simulated airflow patterns to determine optimal air-conditioner placement for occupant comfort, based on ASHRAE thermal comfort standards.
+This project explores how air-conditioner placement affects thermal comfort in an office environment. Three different layout configurations were modeled and simulated using CFD to evaluate airflow behavior and its effect on occupant comfort, using the realizable k-epsilon turbulence model with scalable wall functions. Results were assessed against comfort criteria across varying airflow velocities to identify configurations that best support a comfortable, productive indoor environment.
 
 ## Tools & Technologies
 - **Autodesk Inventor** — office layout modeling
-- **ANSYS 2021 R1** — CFD airflow simulation
+- **ANSYS 2021 R1** — CFD simulation (realizable k-epsilon turbulence model)
 
 ## Published Paper
 This work was peer-reviewed and published:
